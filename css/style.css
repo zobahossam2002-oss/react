@@ -1,0 +1,10 @@
+.header-home{
+    background-image: url(../img/download.jpg);
+    height: 700px;
+    background-size: cover;
+}
+.touch-home{
+    background:url(../img/Path\ 62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
+    background-size: cover;
+    height: fit-content;
+}
